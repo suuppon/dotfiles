@@ -55,7 +55,7 @@ git_segment() {
   local branch dirty
   branch=$(git rev-parse --abbrev-ref HEAD 2>/dev/null) || return
   git diff --quiet --ignore-submodules HEAD 2>/dev/null || dirty="*"
-  printf ' %s%s' "$branch" "$dirty"
+  printf '⎇ %s%s' "$branch" "$dirty"
 }
 
 ########## Prompt ##########
